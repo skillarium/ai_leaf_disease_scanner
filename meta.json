@@ -1,0 +1,19 @@
+{
+  "num": 21,
+  "title": "AI Leaf Disease Scanner",
+  "concept": "Agri-tech classification",
+  "summary": "Classify healthy vs diseased leaf patterns from color/spot features.",
+  "kind": "vision_class",
+  "labels": [
+    "healthy",
+    "diseased"
+  ],
+  "demo_map": {
+    "healthy": "HEALTHY leaf",
+    "diseased": "DISEASED leaf - check plant"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
